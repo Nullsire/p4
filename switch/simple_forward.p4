@@ -68,7 +68,6 @@ control SwitchIngress(
         }
 
         table t_ipv4_lpm {
-        table t_ipv4_lpm {
             key = {
                 hdr.ipv4.dst_ip: lpm;
                 hdr.ipv4.dst_ip: lpm;
